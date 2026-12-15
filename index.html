@@ -1,0 +1,2182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#43223e" />
+  <title>Strata Matria — Гистология матки</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=nAeBB01XAt19jxaZiWAdVo8RlQgzmUiQNg3aFr4du3qcJ65AHEcfVTRUERGzTMsrTYxC5uf2SsZPtOCWfz_5VivxX_ShSYMkuDGwo3OarZ-4VnHanIOUZTKHEMhhwWQ0NkQgIU9BsQFHR7idyR11UxAVAC5hBQIqU8VtubGDG9axWHk_Z0_mw-UU_LMJCdXRT7GL0VxALj4tAO7Y5RgkBR52M20pyJqE4MvtVGuYSpjnqBjC6g9NVB3j6V0gPdO52zqTHpPfen_8DJxunOr71BWYCKI_GHzlcNW2ZxAbEZaq6389xkBpaUGUhDM1pa_FjPgEbKEIavrNHIBYTTOuR-K_eAlsUR0tyYscFVOXVXsdgr6FsY2B-R2-mlxBxpQJJTsxHc08J7Uc-oug-jzappN817tWHHUxcxpDEyybo06a6-DqzhVxPExvLE1sKw3SovSwjl1vyFs54owu3tmv4w" charset="UTF-8"></script><script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=mq2bZpXd8ryWdo_4G_sknwBmQaNZZzTlSfQddLW8IypZ2Qt9omVLbgOUosAxjF4lUSpPMPaYwLJRKiR2M9-23DrmCf3x3vVf-NhbN42SIh7MA98PbJhwJgqkUBVBvVzfQNdSOjDZ2g8VemHTndDKEbi8ruNmtCF_a9MRFTwVa8iti8yfZ149A3VWgazFcIhSC6dI1bdyWyRCX8q8htr8NPDgcAtmwOqzUw18NoPvSVQla1n9Nyx-_5WZpgxgZwnzg4TstOrxEMyikqMQl8Sp3x_Y2YH8b8kv54xLwTvrh7BcbgL9S9miNQYOjTfnqlUuHZQgjbkgx4rIaLuDPFg7IGcvYCr6QJ4WvDeMmOzKOeePZMzy70Im4IUj9f_rIV1rPlQ8t4FNPzN1XjmeZ25QdMTcNsdVzQ4u28iV8MYQm0QY7Rj1m13DorbrBsaa4QsVSMJdaAb7yU3xn41hbFkC4g" charset="UTF-8"></script><script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --plum: #3e1e39;
+      --plum-deep: #2c1428;
+      --berry: #864b72;
+      --berry-light: #a6628e;
+      --berry-dark: #633454;
+      --pink: #f7e8f0;
+      --pink-soft: #fcf4f8;
+      --paper: #fdf7fa;
+      --ink: #2f1f2e;
+      --muted: #6c586a;
+      --border: #e9d7e3;
+      --border-soft: #f2e5ed;
+      --shadow-sm: 0 2px 10px rgba(67, 34, 62, 0.05);
+      --shadow-md: 0 10px 30px rgba(67, 34, 62, 0.07), 0 2px 8px rgba(67, 34, 62, 0.04);
+      --shadow-lg: 0 18px 44px rgba(67, 34, 62, 0.11), 0 4px 12px rgba(67, 34, 62, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(235, 198, 220, 0.35), transparent 36%),
+        radial-gradient(circle at 88% 24%, rgba(242, 214, 230, 0.38), transparent 38%),
+        radial-gradient(circle at 50% 82%, rgba(235, 200, 222, 0.22), transparent 45%);
+      background-attachment: fixed;
+      color: var(--ink);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Шапка сайта */
+    .hero-header {
+      background-image:
+        linear-gradient(155deg, rgba(50, 22, 46, 0.62) 0%, rgba(78, 36, 70, 0.56) 50%, rgba(44, 20, 40, 0.74) 100%),
+        url('88.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: #ffffff;
+      padding: clamp(54px, 8vw, 84px) 20px clamp(50px, 7vw, 76px);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(44, 20, 40, 0.18);
+    }
+
+    .hero-header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 22% 18%, rgba(255, 255, 255, 0.16), transparent 52%),
+        radial-gradient(circle at 82% 80%, rgba(196, 114, 162, 0.22), transparent 48%);
+      pointer-events: none;
+    }
+
+    .hero-glass-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 0;
+    }
+
+    .hero-glass-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 8px 24px rgba(24, 9, 22, 0.2);
+      max-width: 100%;
+    }
+
+    .hero-glass-title {
+      padding: 12px 34px;
+    }
+
+    .hero-glass-subtitle {
+      padding: 8px 24px;
+    }
+
+    .hero-glass-desc {
+      padding: 10px 24px;
+      border-radius: 24px;
+      max-width: 42rem;
+    }
+
+    .hero-title {
+      letter-spacing: -0.025em;
+      text-shadow: 0 4px 20px rgba(24, 9, 22, 0.38);
+      line-height: 1.12;
+    }
+
+    .hero-subtitle-text {
+      text-shadow: 0 2px 12px rgba(24, 9, 22, 0.3);
+      line-height: 1.3;
+    }
+
+    .hero-desc-text {
+      text-shadow: 0 1px 10px rgba(24, 9, 22, 0.32);
+    }
+
+    /* Липкая навигационная панель */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 252, 254, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      z-index: 35;
+      padding: 11px 16px;
+      display: flex;
+      justify-content: safe center;
+      gap: 6px;
+      overflow-x: auto;
+      box-shadow: 0 4px 20px rgba(67, 34, 62, 0.06);
+      border-bottom: 1px solid rgba(233, 215, 227, 0.85);
+    }
+
+    .sticky-nav::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    .sticky-nav::-webkit-scrollbar-thumb {
+      background: #dfc3d5;
+      border-radius: 9999px;
+    }
+
+    .sticky-nav a {
+      white-space: nowrap;
+      color: var(--berry-dark);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 13.5px;
+      padding: 8px 15px;
+      border-radius: 9999px;
+      transition: background-color 0.22s ease, color 0.22s ease, transform 0.18s ease, box-shadow 0.22s ease;
+    }
+
+    .sticky-nav a:hover {
+      background-color: var(--pink);
+      color: var(--plum);
+      transform: translateY(-1px);
+    }
+
+    .sticky-nav a.active-link {
+      background-color: var(--berry);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(134, 75, 114, 0.26);
+    }
+
+    /* Карточки разделов */
+    .lab-card {
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 24px;
+      padding: clamp(22px, 4.2vw, 34px);
+      margin: 26px 0;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-soft);
+      scroll-margin-top: 76px;
+      transition: box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .lab-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: var(--border);
+    }
+
+    @keyframes cardFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .section-heading {
+      font-size: clamp(1.28rem, 2.5vw, 1.55rem);
+      font-weight: 800;
+      color: #773660;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+      margin-top: 0;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-heading::before {
+      content: "";
+      display: inline-block;
+      width: 5px;
+      height: 1.15em;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, var(--berry-light), var(--plum));
+      flex-shrink: 0;
+    }
+
+    .lab-fact {
+      background: linear-gradient(135deg, #fbf0f6 0%, #f7e6f0 100%);
+      border-left: 4px solid var(--berry);
+      border-top: 1px solid rgba(166, 98, 142, 0.14);
+      border-right: 1px solid rgba(166, 98, 142, 0.14);
+      border-bottom: 1px solid rgba(166, 98, 142, 0.14);
+      padding: 15px 18px;
+      border-radius: 14px;
+      margin: 16px 0;
+      color: var(--ink);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    #facts .lab-fact:hover {
+      transform: translateX(3px);
+      box-shadow: 0 4px 14px rgba(134, 75, 114, 0.09);
+    }
+
+    /* Кнопки управления */
+    .lab-btn {
+      border: 1px solid rgba(134, 75, 114, 0.16);
+      border-radius: 12px;
+      padding: 10px 17px;
+      background-color: #f4e2ec;
+      color: var(--berry-dark);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      touch-action: manipulation;
+    }
+
+    .lab-btn:hover:not(:disabled) {
+      background-color: var(--berry);
+      border-color: var(--berry);
+      color: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(134, 75, 114, 0.22);
+    }
+
+    .lab-btn:active:not(:disabled) {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .lab-btn:focus-visible,
+    .quiz-option:focus-visible,
+    .zoom-icon-btn:focus-visible,
+    .sticky-nav a:focus-visible {
+      outline: 2px solid var(--berry);
+      outline-offset: 2px;
+    }
+
+    .lab-btn.active {
+      background: linear-gradient(135deg, var(--berry) 0%, #6f395c 100%);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(134, 75, 114, 0.3);
+    }
+
+    .lab-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Контейнеры фотографий и живого среза */
+    .micro-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #f7dce9;
+      border: 1px solid #e6c9dc;
+      box-shadow: 0 4px 16px rgba(67, 34, 62, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+    }
+
+    .micro-photo {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .micro-frame:hover .micro-photo {
+      transform: scale(1.02);
+    }
+
+    .micro-canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .micro-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(54, 24, 49, 0.84);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .day-pill {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--plum);
+      border: 1px solid #e2c5d8;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 13px;
+      border-radius: 9999px;
+      box-shadow: 0 4px 12px rgba(67, 34, 62, 0.14);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .zoom-icon-btn {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--plum);
+      border: 1px solid #e2c5d8;
+      border-radius: 11px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(67, 34, 62, 0.16);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+      z-index: 2;
+    }
+
+    .zoom-icon-btn:hover {
+      background: var(--berry);
+      border-color: var(--berry);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    /* Панель управления и ползунок 28 дней */
+    .cycle-controls-panel {
+      background: linear-gradient(180deg, #fffafd 0%, #fcf2f7 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: clamp(16px, 3vw, 22px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hormone-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      background: #f2dfea;
+      color: #6b385a;
+      border: 1px solid rgba(134, 75, 114, 0.16);
+    }
+
+    input[type="range"].cycle-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #b85680 0% 18%, #e49ec0 18% 50%, #855299 50% 100%);
+      outline: none;
+      cursor: pointer;
+      box-shadow: inset 0 1px 3px rgba(67, 34, 62, 0.2);
+    }
+
+    input[type="range"].cycle-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 4px solid var(--plum);
+      box-shadow: 0 3px 10px rgba(67, 34, 62, 0.35);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    input[type="range"].cycle-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.14);
+      box-shadow: 0 4px 14px rgba(67, 34, 62, 0.45);
+    }
+
+    input[type="range"].cycle-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 4px solid var(--plum);
+      box-shadow: 0 3px 10px rgba(67, 34, 62, 0.35);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    input[type="range"].cycle-slider::-moz-range-thumb:hover {
+      transform: scale(1.14);
+    }
+
+    /* Сетка вкладок фаз */
+    .phase-micro-grid {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 22px;
+      align-items: start;
+      margin-top: 16px;
+    }
+
+    /* Модальное окно увеличения фотографии */
+    .micro-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(34, 14, 31, 0.78);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      animation: modalFade 0.2s ease;
+    }
+
+    @keyframes modalFade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .micro-modal[hidden] {
+      display: none;
+    }
+
+    .micro-modal-box {
+      background: #ffffff;
+      border-radius: 22px;
+      max-width: 760px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(20, 7, 18, 0.48);
+      border: 1px solid #ead8e4;
+      animation: modalScale 0.22s ease;
+    }
+
+    @keyframes modalScale {
+      from { transform: scale(0.96); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    /* Карточки патологий */
+    .disease-card {
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin: 14px 0;
+      background: linear-gradient(180deg, #ffffff 0%, #fffbfe 100%);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .disease-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(101, 49, 76, 0.09);
+      border-color: #dfc0d4;
+    }
+
+    .disease-tag {
+      display: inline-block;
+      background: #f4e2ed;
+      color: #6d3a5c;
+      border: 1px solid rgba(134, 75, 114, 0.14);
+      border-radius: 9999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    /* Мини-олимпиада */
+    .quiz-progress-track {
+      height: 10px;
+      background: #f0dce8;
+      border-radius: 9999px;
+      overflow: hidden;
+      margin: 10px 0 20px;
+      box-shadow: inset 0 1px 2px rgba(67, 34, 62, 0.12);
+    }
+
+    .quiz-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #a45e8b, #6f355c, #43223e);
+      border-radius: 9999px;
+      width: 0%;
+      transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .quiz-option {
+      display: block;
+      width: 100%;
+      text-align: left;
+      margin: 10px 0;
+      padding: 14px 18px;
+      background: #fffafd;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      color: var(--ink);
+      font-weight: 500;
+      font-size: 15px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.16s ease, box-shadow 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    .quiz-option:hover:not(:disabled) {
+      border-color: var(--berry);
+      background: #fdf0f7;
+      transform: translateX(3px);
+      box-shadow: 0 4px 12px rgba(134, 75, 114, 0.08);
+    }
+
+    .quiz-option.selected {
+      border: 2px solid var(--berry);
+      background: #f7e6f0;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(134, 75, 114, 0.14);
+    }
+
+    .quiz-option.correct {
+      border: 2px solid #2f855a;
+      background: #ebf9f1;
+      color: #1c4d35;
+      font-weight: 600;
+    }
+
+    .quiz-option.wrong {
+      border: 2px solid #c05660;
+      background: #fff0f1;
+      color: #6e242b;
+      font-weight: 600;
+    }
+
+    .quiz-feedback {
+      padding: 14px 18px;
+      border-radius: 14px;
+      margin: 16px 0;
+      background: #f8ebf3;
+      border: 1px solid rgba(134, 75, 114, 0.16);
+      min-height: 52px;
+      color: var(--ink);
+    }
+
+    /* Подвал */
+    .site-footer {
+      background: linear-gradient(145deg, #3e1e39 0%, #52294b 60%, #341830 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 36px 20px;
+      margin-top: 44px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+
+
+    /* Индикатор прогресса чтения */
+    .scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3.5px;
+      width: 0%;
+      background: linear-gradient(90deg, #c97ba9 0%, #864b72 55%, #43223e 100%);
+      z-index: 60;
+      pointer-events: none;
+      transition: width 0.08s linear;
+      box-shadow: 0 1px 6px rgba(134, 75, 114, 0.35);
+    }
+
+    /* Латинские термины и переключатель */
+    .latin-term {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--berry);
+      font-size: 0.92em;
+      margin-left: 3px;
+      transition: opacity 0.2s ease;
+    }
+
+    body.hide-latin .latin-term {
+      display: none;
+    }
+
+    .nav-latin-btn {
+      white-space: nowrap;
+      border: 1px solid rgba(134, 75, 114, 0.28);
+      background: #f9edf4;
+      color: var(--plum);
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 6px 13px;
+      border-radius: 9999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-left: 6px;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+      touch-action: manipulation;
+    }
+
+    .nav-latin-btn:hover {
+      background: var(--berry);
+      border-color: var(--berry);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .nav-latin-btn.active {
+      background: linear-gradient(135deg, var(--plum) 0%, var(--berry) 100%);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(62, 30, 57, 0.22);
+    }
+
+    /* Анимации появления при прокрутке (Scroll Reveal) */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(28px);
+      transition:
+        opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.28s ease,
+        border-color 0.28s ease;
+      will-change: opacity, transform;
+    }
+
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(18px);
+      transition:
+        opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.22s ease,
+        border-color 0.22s ease;
+      will-change: opacity, transform;
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-on-scroll,
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .scroll-progress-bar {
+        transition: none !important;
+      }
+    }
+
+    /* Кнопка «Наверх» */
+    .back-to-top {
+      position: fixed;
+      right: 22px;
+      bottom: 24px;
+      width: 48px;
+      height: 48px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: linear-gradient(135deg, var(--berry) 0%, var(--plum) 100%);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 50;
+      box-shadow: 0 10px 24px rgba(62, 30, 57, 0.32);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(14px) scale(0.92);
+      transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease, box-shadow 0.2s ease, background 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0) scale(1);
+    }
+
+    .back-to-top:hover {
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 14px 30px rgba(62, 30, 57, 0.42);
+    }
+
+    .back-to-top:active {
+      transform: translateY(0) scale(0.96);
+    }
+
+    .back-to-top:focus-visible {
+      outline: 2px solid var(--berry);
+      outline-offset: 3px;
+    }
+
+    .back-to-top svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .sticky-nav {
+        justify-content: flex-start;
+      }
+      .phase-micro-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-header {
+        padding: 44px 16px;
+      }
+      .hero-glass-title {
+        padding: 10px 24px;
+      }
+      .hero-glass-subtitle {
+        padding: 7px 18px;
+      }
+      .hero-glass-desc {
+        padding: 9px 16px;
+        border-radius: 18px;
+      }
+      .micro-badge,
+      .day-pill {
+        font-size: 10.5px;
+        padding: 4px 9px;
+        top: 8px;
+      }
+      .micro-badge { left: 8px; }
+      .day-pill { right: 8px; }
+      .back-to-top {
+        right: 16px;
+        bottom: 18px;
+        width: 44px;
+        height: 44px;
+      }
+      .micro-badge {
+        max-width: 56%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Индикатор прогресса чтения -->
+  <div id="scrollProgressBar" class="scroll-progress-bar" aria-hidden="true"></div>
+  <!-- Шапка -->
+  <header class="hero-header">
+    <div class="relative z-10 max-w-3xl mx-auto">
+      <div class="hero-glass-stack">
+        <div class="hero-glass-pill hero-glass-title">
+          <h1 class="hero-title text-4xl sm:text-5xl font-extrabold m-0">Strata Matria</h1>
+        </div>
+        <div class="hero-glass-pill hero-glass-subtitle">
+          <p class="hero-subtitle-text text-base sm:text-xl font-bold m-0 text-white">
+            Матка: от строения к функции
+          </p>
+        </div>
+        <div class="hero-glass-pill hero-glass-desc">
+          <p class="hero-desc-text text-sm sm:text-base m-0 text-white/95 leading-relaxed">
+            Исследуй эндометрий, наблюдай перестройку тканей под микроскопом и проверь себя в роли гистологического эксперта.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Навигация по разделам -->
+  <nav class="sticky-nav" aria-label="Навигация по разделам">
+    <a href="#intro" class="active-link">Строение</a>
+    <a href="#phases">Фазы цикла</a>
+    <a href="#cycle-animation">Анимация тканей</a>
+    <a href="#facts">Факты</a>
+    <a href="#diseases">Заболевания</a>
+    <a href="#quiz">Олимпиада</a>
+    <button type="button" id="latinToggleBtn" class="nav-latin-btn active" aria-pressed="true" title="Показать или скрыть латинские термины">LA Латынь: ВКЛ</button>
+  </nav>
+
+  <main class="max-w-4xl mx-auto px-4 py-5">
+    <!-- Знакомство с маткой -->
+    <section class="lab-card" id="intro">
+      <h2 class="section-heading">Знакомство с маткой</h2>
+      <p class="mb-3">Стенка тела и дна матки состоит из трёх оболочек:</p>
+      <ul class="list-disc pl-6 space-y-2.5 my-3 marker:text-[#864b72]">
+        <li>
+          <b>Эндометрий</b> <span class="latin-term">(Endometrium)</span> — слизистая оболочка с однослойным призматическим покровным эпителием (реснитчатые и секреторные клетки), простыми трубчатыми маточными железами <span class="latin-term">(glandulae uterinae)</span> и специализированной соединительнотканной стромой. Его функциональный слой <span class="latin-term">(stratum functionale)</span> циклически изменяется, а базальный <span class="latin-term">(stratum basale)</span> обеспечивает регенерацию.
+        </li>
+        <li>
+          <b>Миометрий</b> <span class="latin-term">(Myometrium)</span> — мощная мышечная оболочка из трёх переплетающихся слоёв пучков гладких миоцитов (подслизистого, сосудистого и надсосудистого) с богатой сосудистой сетью.
+        </li>
+        <li>
+          <b>Периметрий</b> <span class="latin-term">(Perimetrium)</span> — наружная серозная оболочка (мезотелий на тонкой соединительнотканной основе), покрывающая большую часть тела и дна матки; в области передней поверхности шейки и по боковым краям наружная оболочка представлена адвентицией <span class="latin-term">(tunica adventitia)</span>.
+        </li>
+      </ul>
+      <div class="lab-fact mb-0">
+        <b>Главное для микроскопии:</b> оценивайте не только форму желёз (прямые или извитые), но и ширину их просвета, наличие секрета, плотность/отёчность стромы и степень спирализации артерий.
+      </div>
+    </section>
+
+    <!-- Путешествие по фазам цикла -->
+    <section class="lab-card" id="phases">
+      <h2 class="section-heading">Путешествие по фазам цикла</h2>
+      <p class="text-sm text-[#6c586a] mb-4">
+        Дни указаны ориентировочно для условного 28-дневного цикла. Нажми на фазу, чтобы увидеть описание и фотографию препарата.
+      </p>
+      <div class="flex flex-wrap gap-2.5 my-3" role="tablist" aria-label="Фазы менструального цикла">
+        <button type="button" role="tab" class="lab-btn active" data-phase-index="0">Менструальная</button>
+        <button type="button" role="tab" class="lab-btn" data-phase-index="1">Пролиферативная</button>
+        <button type="button" role="tab" class="lab-btn" data-phase-index="2">Секреторная</button>
+      </div>
+      <div id="phaseContent" class="leading-relaxed"></div>
+    </section>
+
+    <!-- Интерактивная анимация перестройки эндометрия -->
+    <section class="lab-card" id="cycle-animation">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+        <h2 class="section-heading m-0">Анимация перестройки эндометрия</h2>
+        <button type="button" class="lab-btn text-xs py-2 px-3.5 active" id="toggleLabelsBtn">
+          🏷 Подписи слоёв: ВКЛ
+        </button>
+      </div>
+      <p class="mb-4 text-sm sm:text-base text-[#4a3748]">
+        Рассмотрите гистологическую схему среза стенки матки (в цветах окраски Г-Э) в динамике условного 28-дневного цикла: от отторжения функционального слоя и роста прямых трубчатых желёз до спирализации артерий, расширения просветов с эозинофильным секретом и отёка стромы.
+      </p>
+
+      <!-- Живой гистологический срез на HTML5 Canvas -->
+      <div class="micro-frame mb-4">
+        <span class="micro-badge">Срез стенки матки · Окраска: Г-Э · ув. ×40</span>
+        <span class="day-pill" id="liveDayBadge">День 1 / 28 · Менструальная фаза</span>
+        <canvas
+          id="uterusLiveCanvas"
+          class="micro-canvas"
+          aria-label="Интерактивная анимация гистологического среза эндометрия и миометрия по дням менструального цикла"
+        ></canvas>
+      </div>
+
+      <!-- Ползунок дней цикла (1–28) -->
+      <div class="cycle-controls-panel">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="font-bold text-[#3e1e39] text-base" id="livePhaseTitle">
+            День 1 (Дни 1–5): Менструальная фаза
+          </span>
+          <span class="hormone-pill" id="liveHormoneBadge">
+            Эстрогены ↓ · Прогестерон ↓
+          </span>
+        </div>
+
+        <p class="text-sm text-[#352334] mt-1 mb-4 leading-relaxed" id="liveMorphologyDesc">
+          Спазм спиральных артерий вызывает ишемию, некроз и отторжение функционального слоя эндометрия вместе с фрагментами желёз и эритроцитами. Базальный слой сохраняется.
+        </p>
+
+        <label for="cycleDaySlider" class="sr-only">День менструального цикла от 1 до 28</label>
+        <input
+          type="range"
+          id="cycleDaySlider"
+          class="cycle-slider"
+          min="1"
+          max="28"
+          step="1"
+          value="1"
+        />
+        <div class="flex justify-between text-xs text-[#6c586a] font-semibold mt-2">
+          <span>День 1 (Менструация)</span>
+          <span>День 14 (Овуляция)</span>
+          <span>День 28 (Конец цикла)</span>
+        </div>
+
+        <!-- Кнопки управления анимацией и быстрого перехода к фазам -->
+        <div class="flex flex-wrap items-center justify-between gap-3 mt-5 pt-3 border-t border-[#ead8e4]/70">
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="lab-btn" id="cyclePlay">▶ Запустить цикл</button>
+            <button type="button" class="lab-btn" id="cycleReset">↺ Сначала</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" class="lab-btn text-xs py-2 px-3" data-jump-day="2">Менструация</button>
+            <button type="button" class="lab-btn text-xs py-2 px-3" data-jump-day="9">Пролиферация</button>
+            <button type="button" class="lab-btn text-xs py-2 px-3" data-jump-day="14">Овуляция</button>
+            <button type="button" class="lab-btn text-xs py-2 px-3" data-jump-day="22">Секреция</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-fact mt-4 mb-0">
+        <b>Обрати внимание на срез:</b> нижние слои — <b>миометрий</b> <span class="latin-term">(Myometrium)</span> и <b>базальный слой эндометрия</b> <span class="latin-term">(stratum basale)</span> — остаются стабильными весь цикл, тогда как <b>функциональный слой</b> <span class="latin-term">(stratum functionale)</span> полностью обновляется каждый цикл.
+      </div>
+    </section>
+
+    <!-- Интересные факты -->
+    <section class="lab-card" id="facts">
+      <h2 class="section-heading">Интересные факты</h2>
+      <div class="lab-fact">
+        <b>1. Эндометрий умеет восстанавливаться.</b><br />
+        После менструации его функциональный слой восстанавливается благодаря пролиферации эпителия из донышек желёз и стромальных клеток сохранившегося базального слоя.
+      </div>
+      <div class="lab-fact">
+        <b>2. Железы меняют форму.</b><br />
+        В пролиферативную фазу они обычно прямые и узкие, а после овуляции становятся более извитыми (пилообразными) и секреторно активными.
+      </div>
+      <div class="lab-fact">
+        <b>3. Строма — не просто «фон».</b><br />
+        Соединительная ткань эндометрия тоже меняется под действием гормонов: меняются её клеточные свойства, отёчность и сосудистое окружение, а в позднюю секреторную фазу развивается преддецидуальная реакция.
+      </div>
+      <div class="lab-fact">
+        <b>4. Спиральные артерии чувствительны к гормонам.</b><br />
+        Их рост и извитость усиливаются во вторую фазу цикла, а падение прогестерона запускает их длительный спазм, ишемию функционального слоя и начало менструации.
+      </div>
+      <div class="lab-fact mb-0">
+        <b>5. По ткани можно предположить фазу цикла.</b><br />
+        Гистолог оценивает совокупность признаков (железы, эпителий, строму, сосуды), а не один-единственный показатель.
+      </div>
+    </section>
+
+    <!-- Заболевания и состояния, связанные с темой -->
+    <section class="lab-card" id="diseases">
+      <h2 class="section-heading">Заболевания и состояния, связанные с темой</h2>
+      <div class="disease-card">
+        <span class="disease-tag">Эндометрий вне полости матки</span>
+        <h3 class="text-lg font-bold text-[#5e2f4e] my-1">Эндометриоз <span class="latin-term">(Endometriosis)</span></h3>
+        <p class="my-2">
+          Наличие ткани, морфологически и функционально сходной с эндометрием, за пределами полости матки (чаще на брюшине малого таза, яичниках, связочном аппарате; реже в других органах). Очаги способны реагировать на гормональные влияния и вызывать хроническое воспаление, спайки и фиброз.
+        </p>
+        <p class="my-1 text-sm text-[#4a3748]">
+          <b>Связь с гистологией:</b> вне полости и стенки матки выявляют железы и строму эндометриального типа, нередко в сочетании с кровоизлияниями, скоплениями гемосидерофагов и фиброзной тканью.
+        </p>
+      </div>
+
+      <div class="disease-card">
+        <span class="disease-tag">Очаги в толще миометрия</span>
+        <h3 class="text-lg font-bold text-[#5e2f4e] my-1">Аденомиоз <span class="latin-term">(Adenomyosis)</span></h3>
+        <p class="my-2">
+          Внедрение элементов эндометрия в мышечную оболочку матки, часто сопровождающееся гипертрофией и гиперплазией прилежащих гладких миоцитов, увеличением матки, болезненными и/или обильными менструациями.
+        </p>
+        <p class="my-1 text-sm text-[#4a3748]">
+          <b>Связь с гистологией:</b> в толще миометрия обнаруживают железы и строму эндометриального типа (обычно с сохранением связи с базальным слоем или на некоторой глубине от эндомиометральной границы), вокруг которых часто выражена гладкомышечная гипертрофия.
+        </p>
+      </div>
+
+      <div class="disease-card">
+        <span class="disease-tag">Пролиферация железистого компонента</span>
+        <h3 class="text-lg font-bold text-[#5e2f4e] my-1">Гиперплазия эндометрия <span class="latin-term">(Hyperplasia endometrii)</span></h3>
+        <p class="my-2">
+          Чрезмерное разрастание эндометрия с увеличением железисто-стромального соотношения и нарушением архитектоники желёз. В классификации ВОЗ разделяют гиперплазию <b>без атипии</b> и <b>с атипией</b> (атипическая гиперплазия / эндометриоидная интраэпителиальная неоплазия, ЭИН), имеющую более высокий риск перехода в эндометриоидную карциному.
+        </p>
+        <p class="my-1 text-sm text-[#4a3748]">
+          <b>Связь с гистологией:</b> оценивают плотность и ветвление/извитость желёз, соотношение желёз и стромы, а также наличие или отсутствие цитологической атипии эпителия.
+        </p>
+      </div>
+
+      <div class="disease-card">
+        <span class="disease-tag">Локальное образование слизистой</span>
+        <h3 class="text-lg font-bold text-[#5e2f4e] my-1">Полип эндометрия <span class="latin-term">(Polypus endometrii)</span></h3>
+        <p class="my-2">
+          Локализованное доброкачественное разрастание слизистой оболочки матки, выступающее в полость матки. Может протекать бессимптомно или проявляться аномальными маточными кровотечениями.
+        </p>
+        <p class="my-1 text-sm text-[#4a3748]">
+          <b>Связь с гистологией:</b> образование состоит из железистого компонента (железы нередко расположены хаотично или кистозно расширены), фиброзированной стромы и характерных толстостенных (склерозированных) кровеносных сосудов.
+        </p>
+      </div>
+
+      <div class="disease-card">
+        <span class="disease-tag">Опухоль миометрия</span>
+        <h3 class="text-lg font-bold text-[#5e2f4e] my-1">Лейомиома матки (миома) <span class="latin-term">(Leiomyoma uteri)</span></h3>
+        <p class="my-2">
+          Наиболее частая доброкачественная опухоль стенки матки, происходящая из гладкомышечных клеток миометрия с разной степенью выраженности соединительнотканного компонента.
+        </p>
+        <p class="my-1 text-sm text-[#4a3748]">
+          <b>Связь с гистологией:</b> характеризуется переплетающимися пучками гладких миоцитов с удлинёнными «сигарообразными» ядрами (часто формирующими вихревые структуры), низкой митотической активностью, без выраженной ядерной атипии и признаков инвазивного роста.
+        </p>
+      </div>
+
+      <div class="lab-fact mb-0">
+        <b>Краткая памятка по различиям:</b> при <b>эндометриозе</b> ткань, сходная с эндометрием, находится вне матки; при <b>аденомиозе</b> — в толще миометрия; при <b>гиперплазии эндометрия</b> разрастается сама слизистая с изменением соотношения желёз и стромы; <b>полип</b> — локальное образование слизистой, выступающее в полость матки; <b>лейомиома</b> — доброкачественная гладкомышечная опухоль миометрия.
+      </div>
+    </section>
+
+    <!-- Мини-олимпиада по гистологии -->
+    <section class="lab-card" id="quiz">
+      <h2 class="section-heading">Мини-олимпиада по гистологии</h2>
+      <p class="mb-4 text-[#4a3748]">
+        8 вопросов по строению матки, фазам цикла и микроскопическим признакам. Выбери один ответ. После каждого ответа появится объяснение.
+      </p>
+      <div class="flex flex-wrap justify-between gap-2 text-sm text-[#6c586a] font-semibold">
+        <span id="quizCounter">Вопрос 1 из 8</span>
+        <span id="quizScoreLive">Правильных ответов: 0</span>
+      </div>
+      <div class="quiz-progress-track">
+        <div class="quiz-progress-fill" id="quizProgressFill"></div>
+      </div>
+      <div id="quizQuestion" aria-live="polite"></div>
+      <div id="quizFeedback" class="quiz-feedback" aria-live="polite">Выбери вариант ответа.</div>
+      <div class="flex flex-wrap gap-2.5 items-center mt-3">
+        <button type="button" class="lab-btn" id="quizCheck" disabled>Ответить</button>
+        <button type="button" class="lab-btn" id="quizNext" disabled hidden>Следующий вопрос →</button>
+        <button type="button" class="lab-btn" id="quizRestart" hidden>Пройти заново</button>
+      </div>
+      <div id="quizFinal" class="mt-4" hidden></div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <h3 class="text-xl font-extrabold tracking-tight m-0">Strata Matria</h3>
+    <div class="max-w-3xl mx-auto mt-3 text-xs sm:text-sm text-[#ead9e5] leading-relaxed opacity-95">
+      Валиева&nbsp;К.Э. · Гафуров&nbsp;Н.И. · Зайтунова&nbsp;Р.С. · Зонтова&nbsp;Е.Р. · Кадыров&nbsp;А.Р.<br />
+      Кутковая&nbsp;М.С. · Мисюкова&nbsp;В.Ю. · Сипачева&nbsp;А.А. · Хамидуллина&nbsp;К.В. · Шарипова&nbsp;А.А.
+    </div>
+  </footer>
+
+  <!-- Кнопка «Наверх» -->
+  <button
+    type="button"
+    id="backToTopBtn"
+    class="back-to-top"
+    aria-label="Вернуться наверх"
+    title="Наверх"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5" />
+      <path d="M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- Модальное окно детального просмотра фотографии -->
+  <div id="microModal" class="micro-modal" hidden role="dialog" aria-modal="true" aria-labelledby="microModalTitle">
+    <div class="micro-modal-box">
+      <div class="flex items-center justify-between gap-2 mb-3.5">
+        <h3 id="microModalTitle" class="text-base sm:text-lg font-bold text-[#3e1e39] m-0">
+          Микропрепарат эндометрия
+        </h3>
+        <button type="button" class="lab-btn py-1.5 px-3 text-xs" id="closeMicroModal">✕ Закрыть</button>
+      </div>
+      <div class="micro-frame mb-3.5">
+        <img id="modalMicroImg" src="" alt="Увеличенный препарат" class="micro-photo" />
+      </div>
+      <p id="microModalDesc" class="text-sm text-[#352334] m-0 leading-relaxed"></p>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * Детерминированный генератор псевдослучайных чисел для воспроизводимой
+     * отрисовки гистологических структур на HTML5 Canvas.
+     */
+    function createSeededRandom(seed) {
+      let s = seed % 2147483647;
+      if (s <= 0) s += 2147483646;
+      return function () {
+        s = (s * 16807) % 2147483647;
+        return (s - 1) / 2147483646;
+      };
+    }
+
+    /**
+     * Безопасная отрисовка скруглённого прямоугольника (совместимость со старыми браузерами).
+     */
+    function drawRoundedRect(ctx, x, y, w, h, r) {
+      if (typeof ctx.roundRect === "function") {
+        ctx.roundRect(x, y, w, h, r);
+        return;
+      }
+      const radius = Math.min(r, w / 2, h / 2);
+      ctx.moveTo(x + radius, y);
+      ctx.arcTo(x + w, y, x + w, y + h, radius);
+      ctx.arcTo(x + w, y + h, x, y + h, radius);
+      ctx.arcTo(x, y + h, x, y, radius);
+      ctx.arcTo(x, y, x + w, y, radius);
+      ctx.closePath();
+    }
+
+    /**
+     * Интерактивная морфологическая отрисовка среза стенки матки
+     * в зависимости от непрерывного дня цикла (1.0 .. 28.0) и времени пульсации.
+     */
+    function drawUterusWallCrossSection(canvas, dayFloat, showLabels, timeSec) {
+      if (!canvas) return;
+      const width = 820;
+      const height = 390;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      if (canvas.width !== width * dpr || canvas.height !== height * dpr) {
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+      }
+
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+      ctx.save();
+      ctx.scale(dpr, dpr);
+
+      // Вычисляем морфологические коэффициенты по дню цикла (1..28)
+      let functionalRatio = 0.2;
+      let tortuosity = 0; // извитость желёз (0 = прямые, 1 = пилообразные)
+      let glandRadius = 8; // радиус железы
+      let secretionAmount = 0; // секрет в просвете
+      let sheddingAmount = 0; // интенсивность десквамации (дни 1–5)
+      let edemaAmount = 0; // отёчность стромы (дни 15–28)
+      let spiralCoiling = 0.15; // спирализация артерий
+
+      if (dayFloat <= 5) {
+        const t = (dayFloat - 1) / 4;
+        functionalRatio = 0.78 * (1 - t) + 0.14 * t;
+        sheddingAmount = Math.sin(Math.min(t * 1.15, 1) * Math.PI) * 0.95 + (1 - t) * 0.35;
+        tortuosity = 0.35 * (1 - t);
+        glandRadius = 11 * (1 - t) + 7 * t;
+        spiralCoiling = 0.45 * (1 - t) + 0.1 * t;
+      } else if (dayFloat <= 14) {
+        const t = (dayFloat - 5) / 9;
+        functionalRatio = 0.14 + 0.54 * t;
+        tortuosity = 0.18 * Math.pow(t, 1.5);
+        glandRadius = 7 + 4.5 * t;
+        secretionAmount = t > 0.85 ? (t - 0.85) * 2 : 0;
+        spiralCoiling = 0.12 + 0.35 * t;
+      } else {
+        const t = (dayFloat - 14) / 14;
+        const lateDrop = dayFloat > 26 ? (dayFloat - 26) / 2 : 0;
+        functionalRatio = 0.68 + 0.32 * Math.sin(Math.min(t * 1.15, 1) * (Math.PI / 2)) - lateDrop * 0.14;
+        tortuosity = 0.18 + 0.82 * Math.min(t * 1.25, 1);
+        glandRadius = 11.5 + 6.5 * Math.min(t * 1.2, 1) - lateDrop * 1.5;
+        secretionAmount = Math.min(t * 1.35, 1) * (1 - lateDrop * 0.25);
+        edemaAmount = Math.max(0.15, Math.sin(Math.min(t * 1.1, 1) * (Math.PI / 2)) - lateDrop * 0.45);
+        spiralCoiling = 0.47 + 0.53 * t;
+      }
+
+      // Координаты слоёв по вертикали
+      const myoTop = height - 62;
+      const basalTop = myoTop - 44;
+      const maxFuncHeight = 232;
+      const funcHeight = Math.max(26, maxFuncHeight * functionalRatio);
+      const lumenY = basalTop - funcHeight;
+
+      // 1. Полость матки (верхний светлый фон)
+      const cavityGrad = ctx.createLinearGradient(0, 0, 0, lumenY + 20);
+      cavityGrad.addColorStop(0, "#fff9fc");
+      cavityGrad.addColorStop(1, "#f9eaf2");
+      ctx.fillStyle = cavityGrad;
+      ctx.fillRect(0, 0, width, height);
+
+      // 2. Функциональный слой эндометрия (строма)
+      const funcGrad = ctx.createLinearGradient(0, lumenY, 0, basalTop);
+      if (edemaAmount > 0.2) {
+        funcGrad.addColorStop(0, "#f8d8e8");
+        funcGrad.addColorStop(1, "#efc0d8");
+      } else {
+        funcGrad.addColorStop(0, "#f1c3da");
+        funcGrad.addColorStop(1, "#e5acc9");
+      }
+
+      ctx.fillStyle = funcGrad;
+      ctx.beginPath();
+      ctx.moveTo(0, basalTop);
+      for (let x = 0; x <= width; x += 16) {
+        const wave =
+          Math.sin(x * 0.025 + dayFloat * 0.4) * (2.5 + sheddingAmount * 5) +
+          Math.cos(x * 0.06 - dayFloat * 0.6) * (sheddingAmount * 3.5);
+        ctx.lineTo(x, lumenY + wave);
+      }
+      ctx.lineTo(width, basalTop);
+      ctx.closePath();
+      ctx.fill();
+
+      // Светлые зоны отёка стромы в секреторной фазе
+      if (edemaAmount > 0.05) {
+        const randEdema = createSeededRandom(5501);
+        const count = Math.floor(65 * edemaAmount);
+        for (let i = 0; i < count; i++) {
+          const ex = randEdema() * width;
+          const ey = lumenY + 12 + randEdema() * Math.max(10, funcHeight - 18);
+          ctx.fillStyle = `rgba(255, 250, 253, ${0.42 * edemaAmount})`;
+          ctx.beginPath();
+          ctx.ellipse(ex, ey, 11 + randEdema() * 16, 6 + randEdema() * 9, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      // Клетки стромы функционального слоя
+      const randStroma = createSeededRandom(7717);
+      const cellCount = Math.floor(420 * functionalRatio) + 60;
+      for (let i = 0; i < cellCount; i++) {
+        const cx = randStroma() * width;
+        const cy = lumenY + 8 + randStroma() * Math.max(8, funcHeight - 12);
+        const rot = randStroma() * Math.PI;
+        ctx.fillStyle = edemaAmount > 0.45 ? "#69357d" : "#4b2060";
+        ctx.beginPath();
+        ctx.ellipse(
+          cx,
+          cy,
+          edemaAmount > 0.45 ? 2.6 : 3.0,
+          edemaAmount > 0.45 ? 2.1 : 1.4,
+          rot,
+          0,
+          Math.PI * 2
+        );
+        ctx.fill();
+      }
+
+      // 3. Базальный слой эндометрия
+      const basalGrad = ctx.createLinearGradient(0, basalTop, 0, myoTop);
+      basalGrad.addColorStop(0, "#df9ec0");
+      basalGrad.addColorStop(1, "#cf85ac");
+      ctx.fillStyle = basalGrad;
+      ctx.fillRect(0, basalTop, width, myoTop - basalTop);
+
+      const randBasal = createSeededRandom(8821);
+      for (let i = 0; i < 260; i++) {
+        const bx = randBasal() * width;
+        const by = basalTop + 4 + randBasal() * (myoTop - basalTop - 8);
+        ctx.fillStyle = "#431857";
+        ctx.beginPath();
+        ctx.ellipse(bx, by, 3.0, 1.4, randBasal() * Math.PI, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // 4. Миометрий
+      const myoGrad = ctx.createLinearGradient(0, myoTop, 0, height);
+      myoGrad.addColorStop(0, "#c86c97");
+      myoGrad.addColorStop(1, "#ad527d");
+      ctx.fillStyle = myoGrad;
+      ctx.fillRect(0, myoTop, width, height - myoTop);
+
+      for (let row = 0; row < 4; row++) {
+        const ry = myoTop + 10 + row * 14;
+        ctx.strokeStyle = "rgba(130, 44, 86, 0.45)";
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        for (let x = 0; x <= width; x += 24) {
+          const wy = ry + Math.sin(x * 0.03 + row) * 3;
+          if (x === 0) ctx.moveTo(x, wy);
+          else ctx.lineTo(x, wy);
+        }
+        ctx.stroke();
+      }
+
+      const randMyo = createSeededRandom(9901);
+      for (let i = 0; i < 160; i++) {
+        const mx = randMyo() * width;
+        const my = myoTop + 6 + randMyo() * (height - myoTop - 12);
+        ctx.fillStyle = "#3c134f";
+        ctx.beginPath();
+        ctx.ellipse(mx, my, 5.2, 1.3, (randMyo() - 0.5) * 0.35, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // 5. Спиральные артерии
+      const arteryXPositions = [115, 295, 485, 675];
+      arteryXPositions.forEach((ax, idx) => {
+        const topY = lumenY + Math.max(12, funcHeight * 0.14);
+        const botY = myoTop - 4;
+        const coils = 2 + spiralCoiling * 7;
+        const amp = 3 + spiralCoiling * 11;
+
+        ctx.lineCap = "round";
+        ctx.strokeStyle = "#b92f56";
+        ctx.lineWidth = 3.2 + spiralCoiling * 1.4;
+        ctx.beginPath();
+        const steps = 48;
+        for (let s = 0; s <= steps; s++) {
+          const t = s / steps;
+          const py = botY - (botY - topY) * t;
+          const env = py < basalTop ? Math.min((basalTop - py) / 30, 1) : 0.1;
+          const px = ax + Math.sin(t * Math.PI * coils + idx) * amp * env;
+          if (s === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+
+        // Пульсирующие эритроциты внутри сосуда
+        const pulseOffset = (timeSec * 0.35) % 1;
+        for (let p = 0; p < 4; p++) {
+          const t = (p / 4 + pulseOffset) % 1;
+          const py = botY - (botY - topY) * t;
+          const env = py < basalTop ? Math.min((basalTop - py) / 30, 1) : 0.1;
+          const px = ax + Math.sin(t * Math.PI * coils + idx) * amp * env;
+          ctx.fillStyle = "#ffccd9";
+          ctx.beginPath();
+          ctx.arc(px, py, 1.6, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      });
+
+      // 6. Маточные железы
+      const glandXPositions = [65, 175, 240, 355, 425, 545, 615, 745];
+      glandXPositions.forEach((gx, idx) => {
+        const botY = myoTop - 10;
+        const topY = lumenY + 3;
+        const totalLen = botY - topY;
+        const steps = 54;
+        const pts = [];
+
+        for (let s = 0; s <= steps; s++) {
+          const t = s / steps;
+          const py = botY - totalLen * t;
+          const inFunctional = py < basalTop ? Math.min((basalTop - py) / 24, 1) : 0;
+          const wave =
+            Math.sin(t * Math.PI * (2 + tortuosity * 4.5) + idx * 1.3) *
+            (2 + tortuosity * 13) *
+            inFunctional;
+          pts.push({ x: gx + wave, y: py });
+        }
+
+        // Эпителиальная стенка железы
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.strokeStyle = "#bd5b8d";
+        ctx.lineWidth = glandRadius * 2;
+        ctx.beginPath();
+        pts.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+        ctx.stroke();
+
+        // Просвет железы
+        ctx.strokeStyle = secretionAmount > 0.35 ? "#f8dbe9" : "#fdf7fa";
+        ctx.lineWidth = glandRadius * (0.72 + secretionAmount * 0.42);
+        ctx.beginPath();
+        pts.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+        ctx.stroke();
+
+        // Эозинофильный секрет в просвете
+        if (secretionAmount > 0.1) {
+          for (let s = 6; s < steps - 3; s += 5) {
+            const p = pts[s];
+            ctx.fillStyle = `rgba(214, 108, 161, ${0.62 * secretionAmount})`;
+            ctx.beginPath();
+            ctx.ellipse(p.x, p.y, glandRadius * 0.42, 2.8, 0, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        // Ядра эпителиоцитов
+        for (let s = 2; s < steps - 1; s += 2) {
+          const p = pts[s];
+          [-1, 1].forEach((side) => {
+            const nx = p.x + side * (glandRadius * 0.72);
+            ctx.fillStyle = "#3f1754";
+            ctx.beginPath();
+            ctx.arc(nx, p.y, 1.9, 0, Math.PI * 2);
+            ctx.fill();
+          });
+        }
+      });
+
+      // 7. Покровный эпителий и эффект десквамации (дни 1–5)
+      ctx.strokeStyle = "#a84677";
+      ctx.lineWidth = 4.5;
+      ctx.beginPath();
+      for (let x = 0; x <= width; x += 16) {
+        const wave =
+          Math.sin(x * 0.025 + dayFloat * 0.4) * (2.5 + sheddingAmount * 5) +
+          Math.cos(x * 0.06 - dayFloat * 0.6) * (sheddingAmount * 3.5);
+        const y = lumenY + wave;
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+
+      if (sheddingAmount > 0.08) {
+        const randShed = createSeededRandom(3313);
+        const fragCount = Math.floor(24 * sheddingAmount);
+        for (let f = 0; f < fragCount; f++) {
+          const fx = 30 + randShed() * (width - 60);
+          const floatUp = ((timeSec * 14 + f * 9) % 28) * sheddingAmount;
+          const fy = lumenY - 8 - randShed() * 28 - floatUp;
+
+          ctx.save();
+          ctx.translate(fx, fy);
+          ctx.rotate(randShed() * Math.PI);
+          ctx.fillStyle = "rgba(196, 86, 138, 0.85)";
+          ctx.beginPath();
+          ctx.ellipse(0, 0, 12 + randShed() * 10, 5 + randShed() * 4, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        const rbcCount = Math.floor(140 * sheddingAmount);
+        for (let r = 0; r < rbcCount; r++) {
+          const rx = randShed() * width;
+          const ry = lumenY - 2 - randShed() * 34;
+          ctx.fillStyle = "rgba(194, 34, 72, 0.78)";
+          ctx.beginPath();
+          ctx.arc(rx, ry, 2.0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      // 8. Овуляторный маркер (день 14)
+      if (Math.abs(dayFloat - 14) < 0.75) {
+        ctx.fillStyle = "rgba(62, 30, 57, 0.92)";
+        ctx.beginPath();
+        drawRoundedRect(ctx, width * 0.5 - 138, 14, 276, 30, 15);
+        ctx.fill();
+
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "700 12px Inter, Arial, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("✨ Пик ЛГ · Ориентировочно овуляция", width * 0.5, 33);
+        ctx.textAlign = "left";
+      }
+
+      // 9. Анатомические подписи слоёв
+      if (showLabels) {
+        function drawCallout(targetX, targetY, labelX, labelY, text) {
+          ctx.font = "700 11.5px Inter, Arial, sans-serif";
+          const textW = ctx.measureText(text).width;
+          const boxW = textW + 18;
+          const boxH = 23;
+          const bx = Math.min(Math.max(labelX - 6, 8), width - boxW - 8);
+          const by = labelY - 15;
+
+          // Направляющая выходит из ближайшего к цели края плашки
+          const anchorX = Math.min(Math.max(targetX, bx + 10), bx + boxW - 10);
+          const anchorY = Math.min(Math.max(targetY, by + 6), by + boxH - 6);
+
+          ctx.strokeStyle = "rgba(62, 30, 57, 0.72)";
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.moveTo(targetX, targetY);
+          ctx.lineTo(anchorX, anchorY);
+          ctx.stroke();
+
+          ctx.fillStyle = "#3e1e39";
+          ctx.beginPath();
+          ctx.arc(targetX, targetY, 3.5, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = "rgba(255, 255, 255, 0.94)";
+          ctx.strokeStyle = "#dab8ce";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          drawRoundedRect(ctx, bx, by, boxW, boxH, 9);
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = "#2f1f2e";
+          ctx.fillText(text, bx + 9, by + 15.5);
+        }
+
+        const funcMidY = lumenY + funcHeight * 0.48;
+        drawCallout(208, funcMidY, 20, Math.max(46, lumenY - 12), "Функциональный слой");
+        drawCallout(545, funcMidY, 565, Math.max(46, lumenY - 12), "Маточная железа");
+        drawCallout(485, basalTop - 16, 495, basalTop - 36, "Спиральная артерия");
+        drawCallout(208, basalTop + 24, 20, basalTop + 18, "Базальный слой");
+        drawCallout(120, myoTop + 30, 20, myoTop + 32, "Миометрий");
+      }
+
+      ctx.restore();
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      try {
+        // --- 1. Плавная навигация и автоподсветка активного раздела ---
+        const navLinks = Array.from(document.querySelectorAll(".sticky-nav a"));
+        const sections = navLinks
+          .map((link) => {
+            const id = link.getAttribute("href");
+            return id && id.startsWith("#") ? document.querySelector(id) : null;
+          })
+          .filter(Boolean);
+
+        function setActiveNav(targetId) {
+          navLinks.forEach((item) => {
+            item.classList.toggle("active-link", item.getAttribute("href") === targetId);
+          });
+        }
+
+        navLinks.forEach((link) => {
+          link.addEventListener("click", function (event) {
+            const targetId = link.getAttribute("href");
+            if (targetId && targetId.startsWith("#")) {
+              const targetEl = document.querySelector(targetId);
+              if (targetEl) {
+                event.preventDefault();
+                targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+                setActiveNav(targetId);
+              }
+            }
+          });
+        });
+
+        if ("IntersectionObserver" in window && sections.length > 0) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  setActiveNav("#" + entry.target.id);
+                }
+              });
+            },
+            { rootMargin: "-25% 0px -60% 0px", threshold: 0 }
+          );
+          sections.forEach((sec) => observer.observe(sec));
+        }
+
+
+        // --- 1.1 Кнопка «Наверх» ---
+        const backToTopBtn = document.getElementById("backToTopBtn");
+        if (backToTopBtn) {
+          function updateBackToTopVisibility() {
+            const shouldShow = window.scrollY > 320;
+            backToTopBtn.classList.toggle("visible", shouldShow);
+          }
+
+          window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+          updateBackToTopVisibility();
+
+          backToTopBtn.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        }
+
+
+        // --- 1.2 Переключатель латинских терминов ---
+        const latinToggleBtn = document.getElementById("latinToggleBtn");
+        if (latinToggleBtn) {
+          let showLatin = true;
+          latinToggleBtn.addEventListener("click", function () {
+            showLatin = !showLatin;
+            document.body.classList.toggle("hide-latin", !showLatin);
+            latinToggleBtn.classList.toggle("active", showLatin);
+            latinToggleBtn.setAttribute("aria-pressed", showLatin ? "true" : "false");
+            latinToggleBtn.textContent = showLatin ? "LA Латынь: ВКЛ" : "LA Латынь: ВЫКЛ";
+          });
+        }
+
+        // --- 1.3 Индикатор прогресса чтения и анимации при листании ---
+        const scrollProgressBar = document.getElementById("scrollProgressBar");
+        if (scrollProgressBar) {
+          function updateScrollProgress() {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+            scrollProgressBar.style.width = progress.toFixed(2) + "%";
+          }
+          window.addEventListener("scroll", updateScrollProgress, { passive: true });
+          window.addEventListener("resize", updateScrollProgress, { passive: true });
+          updateScrollProgress();
+        }
+
+        const revealCards = Array.from(document.querySelectorAll(".lab-card"));
+        const revealSubItems = Array.from(
+          document.querySelectorAll(".disease-card, #facts .lab-fact")
+        );
+
+        revealCards.forEach((card) => card.classList.add("reveal-on-scroll"));
+        revealSubItems.forEach((item) => item.classList.add("reveal-item"));
+
+        if ("IntersectionObserver" in window) {
+          const cardObserver = new IntersectionObserver(
+            (entries, obs) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
+          );
+          revealCards.forEach((card) => cardObserver.observe(card));
+
+          const itemObserver = new IntersectionObserver(
+            (entries, obs) => {
+              entries.forEach((entry, idx) => {
+                if (entry.isIntersecting) {
+                  entry.target.style.transitionDelay = (idx % 4) * 70 + "ms";
+                  entry.target.classList.add("is-visible");
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.1, rootMargin: "0px 0px -24px 0px" }
+          );
+          revealSubItems.forEach((item) => itemObserver.observe(item));
+        } else {
+          revealCards.forEach((card) => card.classList.add("is-visible"));
+          revealSubItems.forEach((item) => item.classList.add("is-visible"));
+        }
+
+        // --- 2. Модальное окно увеличения фотографий ---
+        const microModal = document.getElementById("microModal");
+        const modalMicroImg = document.getElementById("modalMicroImg");
+        const microModalTitle = document.getElementById("microModalTitle");
+        const microModalDesc = document.getElementById("microModalDesc");
+        const closeMicroModalBtn = document.getElementById("closeMicroModal");
+
+        function openMicroModal(imgSrc, title, desc) {
+          if (!microModal || !modalMicroImg) return;
+          modalMicroImg.src = imgSrc;
+          modalMicroImg.alt = title;
+          if (microModalTitle) microModalTitle.textContent = title;
+          if (microModalDesc) microModalDesc.textContent = desc;
+          microModal.hidden = false;
+        }
+
+        function closeMicroModal() {
+          if (microModal) microModal.hidden = true;
+        }
+
+        if (closeMicroModalBtn) {
+          closeMicroModalBtn.addEventListener("click", closeMicroModal);
+        }
+        if (microModal) {
+          microModal.addEventListener("click", function (e) {
+            if (e.target === microModal) closeMicroModal();
+          });
+        }
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && microModal && !microModal.hidden) {
+            closeMicroModal();
+          }
+        });
+
+        function bindZoomButtons(rootEl) {
+          const zoomBtns = Array.from(rootEl.querySelectorAll("[data-zoom-src]"));
+          zoomBtns.forEach((btn) => {
+            btn.addEventListener("click", function () {
+              openMicroModal(
+                btn.getAttribute("data-zoom-src"),
+                btn.getAttribute("data-zoom-title"),
+                btn.getAttribute("data-zoom-desc")
+              );
+            });
+          });
+        }
+
+        // --- 3. Путешествие по фазам цикла ---
+        const phases = [
+          {
+            img: "3.png",
+            title: "Менструальная фаза",
+            latin: "Phasis menstrualis (desquamatio)",
+            days: "Начало цикла; обычно около 1–4/5-го дня",
+            text: "Если беременность не наступает, жёлтое тело регрессирует, а уровни прогестерона и эстрогенов снижаются. Это запускает длительный спазм спиральных артерий, ишемию и отторжение функционального слоя эндометрия. В препарате видны фрагменты ткани, кровоизлияния и участки распада желёз и стромы.",
+            fact: "Базальный слой сохраняется и служит источником восстановления эпителия и стромы слизистой.",
+            caption: "Фрагменты желёз и кровоизлияния в строме"
+          },
+          {
+            img: "1.png",
+            title: "Пролиферативная фаза",
+            latin: "Phasis proliferativa",
+            days: "После менструации до овуляции (обычно 5–14-й дни)",
+            text: "Под влиянием эстрогенов восстанавливается и утолщается функциональный слой. Железы прямые (к концу фазы слегка извитые), узкие, трубчатые, с небольшими просветами; в эпителии и плотной клеточной строме встречаются фигуры митоза.",
+            fact: "Характерный признак — утолщение эндометрия, фигуры митоза и прямые узкие трубчатые железы в плотной строме.",
+            caption: "Прямые узкие трубчатые железы и плотная строма"
+          },
+          {
+            img: "2.png",
+            title: "Секреторная фаза",
+            latin: "Phasis secretoria",
+            days: "После овуляции до следующей менструации (обычно 15–28-й дни)",
+            text: "Под влиянием прогестерона железы накапливают гликоген (в раннюю фазу видны субнуклеарные вакуоли), становятся извитыми (пилообразными), их просветы расширяются и заполняются эозинофильным секретом; строма отекает, а в поздней секреторной фазе в ней развивается преддецидуальная реакция.",
+            fact: "Характерный признак — извитые пилообразные железы с широким просветом и эозинофильным секретом.",
+            caption: "Извитые пилообразные железы с секретом и отёчная строма"
+          }
+        ];
+
+        const phaseButtons = Array.from(document.querySelectorAll("[data-phase-index]"));
+        const phaseContentEl = document.getElementById("phaseContent");
+
+        function renderPhase(index) {
+          const phase = phases[index];
+          if (!phase || !phaseContentEl) return;
+
+          phaseButtons.forEach((btn, idx) => {
+            btn.classList.toggle("active", idx === index);
+            btn.setAttribute("aria-selected", idx === index ? "true" : "false");
+          });
+
+          phaseContentEl.innerHTML =
+            `<div class="phase-micro-grid">` +
+              `<div>` +
+                `<div class="micro-frame">` +
+                  `<img src="${phase.img}" alt="${phase.caption}" class="micro-photo" />` +
+                  `<button type="button" class="zoom-icon-btn" data-zoom-src="${phase.img}" data-zoom-title="${phase.title}" data-zoom-desc="${phase.text}">🔍 Увеличить</button>` +
+                `</div>` +
+                `<p class="text-xs text-[#6c586a] mt-2 mb-0">${phase.caption}</p>` +
+              `</div>` +
+              `<div>` +
+                `<h3 class="text-lg font-bold text-[#5e2f4e] mt-0 mb-1">${phase.title} <span class="latin-term">(${phase.latin})</span></h3>` +
+                `<p class="my-1 text-sm text-[#6c586a]"><b>${phase.days}</b></p>` +
+                `<p class="my-2.5">${phase.text}</p>` +
+                `<div class="lab-fact mb-0"><b>Гистологическая подсказка:</b> ${phase.fact}</div>` +
+              `</div>` +
+            `</div>`;
+
+          bindZoomButtons(phaseContentEl);
+        }
+
+        phaseButtons.forEach((btn) => {
+          btn.addEventListener("click", function () {
+            renderPhase(Number(btn.getAttribute("data-phase-index")));
+          });
+        });
+        renderPhase(0);
+
+        // --- 4. Живая гистологическая анимация перестройки эндометрия ---
+        const uterusLiveCanvas = document.getElementById("uterusLiveCanvas");
+        const cycleDaySlider = document.getElementById("cycleDaySlider");
+        const liveDayBadge = document.getElementById("liveDayBadge");
+        const livePhaseTitle = document.getElementById("livePhaseTitle");
+        const liveHormoneBadge = document.getElementById("liveHormoneBadge");
+        const liveMorphologyDesc = document.getElementById("liveMorphologyDesc");
+        const cyclePlayBtn = document.getElementById("cyclePlay");
+        const cycleResetBtn = document.getElementById("cycleReset");
+        const toggleLabelsBtn = document.getElementById("toggleLabelsBtn");
+        const jumpDayButtons = Array.from(document.querySelectorAll("[data-jump-day]"));
+
+        let currentDayFloat = 1.0;
+        let isPlayingCycle = false;
+        let showAnatomicalLabels = true;
+        let lastFrameTime = performance.now();
+
+        function getMorphologyDetails(dayInt) {
+          if (dayInt <= 5) {
+            return {
+              jumpKey: 2,
+              phaseShort: "Менструальная фаза",
+              title: `День ${dayInt} (Дни 1–5): Менструальная фаза`,
+              hormones: "Эстрогены ↓ · Прогестерон ↓",
+              desc: "Спазм спиральных артерий вызывает ишемию, некроз и отторжение функционального слоя эндометрия вместе с фрагментами желёз и эритроцитами. Базальный слой сохраняется."
+            };
+          }
+          if (dayInt <= 13) {
+            return {
+              jumpKey: 9,
+              phaseShort: "Пролиферативная фаза",
+              title: `День ${dayInt} (Дни 6–13): Пролиферативная фаза`,
+              hormones: "Эстрогены ↑↑ · Прогестерон ↓",
+              desc: "Под влиянием эстрогенов функциональный слой утолщается за счёт пролиферации эпителия донышек желёз и клеток стромы базального слоя. Маточные железы прямые и узкие, строма плотная и богата клетками."
+            };
+          }
+          if (dayInt === 14) {
+            return {
+              jumpKey: 14,
+              phaseShort: "Овуляция",
+              title: "День 14: Овуляция (ориентировочно)",
+              hormones: "Пик ЛГ (после пика эстрогенов)",
+              desc: "Эндометрий достиг средней толщины, железы начинают слегка извиваться, готовясь к переходу под контроль прогестерона жёлтого тела."
+            };
+          }
+          if (dayInt <= 26) {
+            return {
+              jumpKey: 22,
+              phaseShort: "Секреторная фаза",
+              title: `День ${dayInt} (Дни 15–26): Секреторная фаза`,
+              hormones: "Прогестерон ↑↑ · Эстрогены ↑",
+              desc: "Под действием прогестерона железы становятся извитыми («пилообразными»), их просветы расширяются и заполняются эозинофильным секретом, спиральные артерии закручиваются, строма отекает, а к концу фазы развивается преддецидуальная реакция."
+            };
+          }
+          return {
+            jumpKey: 22,
+            phaseShort: "Поздняя секреторная (ишемическая) стадия",
+            title: `День ${dayInt} (Дни 27–28): Поздняя секреторная (ишемическая) стадия`,
+            hormones: "Прогестерон ↓ · Эстрогены ↓",
+            desc: "При отсутствии имплантации жёлтое тело регрессирует, уровни прогестерона и эстрогенов падают. Начинается спазм спиральных артерий, отёк стромы уменьшается и нарастает ишемия функционального слоя перед менструацией."
+          };
+        }
+
+        function syncCycleUI() {
+          const dayInt = Math.min(28, Math.max(1, Math.round(currentDayFloat)));
+          const info = getMorphologyDetails(dayInt);
+
+          if (cycleDaySlider && Number(cycleDaySlider.value) !== dayInt) {
+            cycleDaySlider.value = String(dayInt);
+          }
+          if (liveDayBadge) {
+            liveDayBadge.textContent = `День ${dayInt} / 28 · ${info.phaseShort}`;
+          }
+          if (livePhaseTitle) {
+            livePhaseTitle.textContent = info.title;
+          }
+          if (liveHormoneBadge) {
+            liveHormoneBadge.textContent = info.hormones;
+          }
+          if (liveMorphologyDesc) {
+            liveMorphologyDesc.textContent = info.desc;
+          }
+          jumpDayButtons.forEach((btn) => {
+            const btnDay = Number(btn.getAttribute("data-jump-day"));
+            btn.classList.toggle("active", btnDay === info.jumpKey);
+          });
+        }
+
+        function animationLoop(now) {
+          const dt = Math.min((now - lastFrameTime) / 1000, 0.1);
+          lastFrameTime = now;
+
+          if (isPlayingCycle) {
+            currentDayFloat += dt * 1.65;
+            if (currentDayFloat > 28.4) {
+              currentDayFloat = 1.0;
+            }
+            syncCycleUI();
+          }
+
+          drawUterusWallCrossSection(
+            uterusLiveCanvas,
+            currentDayFloat,
+            showAnatomicalLabels,
+            now / 1000
+          );
+          requestAnimationFrame(animationLoop);
+        }
+
+        if (cyclePlayBtn) {
+          cyclePlayBtn.addEventListener("click", function () {
+            isPlayingCycle = !isPlayingCycle;
+            cyclePlayBtn.textContent = isPlayingCycle ? "Ⅱ Пауза" : "▶ Запустить цикл";
+            cyclePlayBtn.classList.toggle("active", isPlayingCycle);
+          });
+        }
+
+        if (cycleResetBtn) {
+          cycleResetBtn.addEventListener("click", function () {
+            isPlayingCycle = false;
+            currentDayFloat = 1.0;
+            if (cyclePlayBtn) {
+              cyclePlayBtn.textContent = "▶ Запустить цикл";
+              cyclePlayBtn.classList.remove("active");
+            }
+            syncCycleUI();
+          });
+        }
+
+        if (cycleDaySlider) {
+          cycleDaySlider.addEventListener("input", function () {
+            isPlayingCycle = false;
+            if (cyclePlayBtn) {
+              cyclePlayBtn.textContent = "▶ Запустить цикл";
+              cyclePlayBtn.classList.remove("active");
+            }
+            currentDayFloat = Number(cycleDaySlider.value);
+            syncCycleUI();
+          });
+        }
+
+        jumpDayButtons.forEach((btn) => {
+          btn.addEventListener("click", function () {
+            const targetDay = Number(btn.getAttribute("data-jump-day"));
+            isPlayingCycle = false;
+            if (cyclePlayBtn) {
+              cyclePlayBtn.textContent = "▶ Запустить цикл";
+              cyclePlayBtn.classList.remove("active");
+            }
+            currentDayFloat = targetDay;
+            syncCycleUI();
+          });
+        });
+
+        if (toggleLabelsBtn) {
+          toggleLabelsBtn.addEventListener("click", function () {
+            showAnatomicalLabels = !showAnatomicalLabels;
+            toggleLabelsBtn.textContent = showAnatomicalLabels
+              ? "🏷 Подписи слоёв: ВКЛ"
+              : "🏷 Подписи слоёв: ВЫКЛ";
+            toggleLabelsBtn.classList.toggle("active", showAnatomicalLabels);
+          });
+        }
+
+        syncCycleUI();
+        requestAnimationFrame(animationLoop);
+
+        // --- 5. Мини-олимпиада по гистологии (8 вопросов) ---
+        const olympiadQuestions = [
+          {
+            q: "Какая оболочка матки подвергается наиболее выраженным циклическим изменениям?",
+            a: ["Миометрий", "Эндометрий", "Периметрий", "Адвентиция"],
+            c: 1,
+            e: "Эндометрий реагирует на циклические изменения гормонального фона. Особенно заметно перестраивается его функциональный слой."
+          },
+          {
+            q: "Какие железы наиболее характерны для пролиферативной фазы?",
+            a: [
+              "Прямые, относительно узкие трубчатые",
+              "Сильно извитые с секретом в просвете",
+              "Полностью отсутствующие",
+              "Альвеолярные разветвлённые"
+            ],
+            c: 0,
+            e: "В пролиферативную фазу железы прямые и узкие; эндометрий восстанавливается и растёт под влиянием эстрогенов."
+          },
+          {
+            q: "Какой признак наиболее характерен для секреторной фазы?",
+            a: [
+              "Отторжение функционального слоя",
+              "Извитые железы и секреторные изменения",
+              "Исчезновение стромы",
+              "Прямые узкие железы"
+            ],
+            c: 1,
+            e: "Под влиянием прогестерона железы становятся извитыми («пилообразными»), их просветы расширяются, появляется эозинофильный секрет."
+          },
+          {
+            q: "Какой слой эндометрия сохраняется после менструации и обеспечивает регенерацию?",
+            a: ["Функциональный", "Базальный", "Серозный", "Мышечный"],
+            c: 1,
+            e: "Базальный слой сохраняется и служит источником эпителия и стромы для восстановления функционального слоя."
+          },
+          {
+            q: "Из каких основных компонентов состоит эндометрий?",
+            a: [
+              "Эпителий, железы и соединительнотканная строма",
+              "Только гладкие миоциты",
+              "Мезотелий и плотная волокнистая соединительная ткань",
+              " Многослойный плоский неороговевающий эпителий и гладкие мышцы"
+            ],
+            c: 0,
+            e: "Эндометрий включает однослойный призматический покровный эпителий, простые трубчатые маточные железы и специализированную строму."
+          },
+          {
+            q: "Что обнаруживают при аденомиозе?",
+            a: [
+              "Эндометриоидные железы и строму в миометрии",
+              "Локальное разрастание слизистой на ножке в полости матки",
+              "Доброкачественная опухоль из гладких миоцитов",
+              "Чрезмерное разрастание желёз в пределах слизистой"
+            ],
+            c: 0,
+            e: "При аденомиозе эндометриальные железы и строма располагаются в толще миометрия среди пучков гладких миоцитов."
+          },
+          {
+            q: "Из какой ткани развивается лейомиома матки?",
+            a: [
+              "Железистого эпителия",
+              "Гладкой мышечной ткани",
+              "Многослойного плоского эпителия",
+              "Жировой ткани"
+            ],
+            c: 1,
+            e: "Лейомиома — доброкачественное образование из гладкомышечных клеток миометрия."
+          },
+          {
+            q: "Что оценивают в образце ткани при исследовании гиперплазии эндометрия?",
+            a: [
+              "Только длину матки",
+              "Архитектонику желёз, их соотношение со стромой и наличие атипии",
+              "Только толщину миометрия",
+              "Цвет наружной оболочки"
+            ],
+            c: 1,
+            e: "Для оценки важны архитектоника и плотность желёз, соотношение желёз и стромы, а также наличие или отсутствие цитологической атипии."
+          }
+        ];
+
+        let quizIndex = 0;
+        let quizScore = 0;
+        let quizChosen = null;
+        let quizLocked = false;
+
+        const quizCounterEl = document.getElementById("quizCounter");
+        const quizScoreLiveEl = document.getElementById("quizScoreLive");
+        const quizProgressFillEl = document.getElementById("quizProgressFill");
+        const quizQuestionEl = document.getElementById("quizQuestion");
+        const quizFeedbackEl = document.getElementById("quizFeedback");
+        const quizCheckBtn = document.getElementById("quizCheck");
+        const quizNextBtn = document.getElementById("quizNext");
+        const quizRestartBtn = document.getElementById("quizRestart");
+        const quizFinalEl = document.getElementById("quizFinal");
+
+        function renderQuizQuestion() {
+          const q = olympiadQuestions[quizIndex];
+          if (!q || !quizQuestionEl) return;
+
+          quizChosen = null;
+          quizLocked = false;
+
+          if (quizCounterEl) {
+            quizCounterEl.textContent = `Вопрос ${quizIndex + 1} из ${olympiadQuestions.length}`;
+          }
+          if (quizScoreLiveEl) {
+            quizScoreLiveEl.textContent = `Правильных ответов: ${quizScore}`;
+          }
+          if (quizProgressFillEl) {
+            quizProgressFillEl.style.width = `${(quizIndex / olympiadQuestions.length) * 100}%`;
+          }
+
+          quizQuestionEl.innerHTML =
+            `<h3 class="text-lg font-bold text-[#2f1f2e] mt-1 mb-3">${q.q}</h3>` +
+            q.a
+              .map(
+                (optionText, idx) =>
+                  `<button type="button" class="quiz-option" data-quiz-option="${idx}">${String.fromCharCode(
+                    65 + idx
+                  )}. ${optionText}</button>`
+              )
+              .join("");
+
+          const optionButtons = Array.from(
+            quizQuestionEl.querySelectorAll("[data-quiz-option]")
+          );
+          optionButtons.forEach((optBtn) => {
+            optBtn.addEventListener("click", function () {
+              if (quizLocked) return;
+              const selectedIdx = Number(optBtn.getAttribute("data-quiz-option"));
+              quizChosen = selectedIdx;
+
+              optionButtons.forEach((b, j) => {
+                b.classList.toggle("selected", j === selectedIdx);
+              });
+
+              if (quizCheckBtn) quizCheckBtn.disabled = false;
+            });
+          });
+
+          if (quizFeedbackEl) {
+            quizFeedbackEl.textContent = "Выбери один вариант ответа.";
+          }
+          if (quizCheckBtn) {
+            quizCheckBtn.hidden = false;
+            quizCheckBtn.disabled = true;
+          }
+          if (quizNextBtn) {
+            quizNextBtn.hidden = true;
+            quizNextBtn.disabled = true;
+          }
+          if (quizRestartBtn) {
+            quizRestartBtn.hidden = true;
+          }
+          if (quizFinalEl) {
+            quizFinalEl.hidden = true;
+            quizFinalEl.innerHTML = "";
+          }
+        }
+
+        function handleQuizCheck() {
+          if (quizChosen === null || quizLocked) return;
+          quizLocked = true;
+
+          const q = olympiadQuestions[quizIndex];
+          const isCorrect = quizChosen === q.c;
+          if (isCorrect) quizScore += 1;
+
+          const optionButtons = Array.from(
+            document.querySelectorAll("[data-quiz-option]")
+          );
+          optionButtons.forEach((btn, j) => {
+            btn.disabled = true;
+            btn.classList.remove("selected");
+            if (j === q.c) btn.classList.add("correct");
+            else if (j === quizChosen) btn.classList.add("wrong");
+          });
+
+          if (quizScoreLiveEl) {
+            quizScoreLiveEl.textContent = `Правильных ответов: ${quizScore}`;
+          }
+          if (quizFeedbackEl) {
+            quizFeedbackEl.innerHTML =
+              (isCorrect ? "✓ Верно! " : "✗ Не совсем. ") + q.e;
+          }
+          if (quizCheckBtn) quizCheckBtn.hidden = true;
+          if (quizNextBtn) {
+            quizNextBtn.hidden = false;
+            quizNextBtn.disabled = false;
+            quizNextBtn.textContent =
+              quizIndex === olympiadQuestions.length - 1
+                ? "Показать результат"
+                : "Следующий вопрос →";
+          }
+        }
+
+        function showQuizSummary() {
+          if (quizQuestionEl) quizQuestionEl.innerHTML = "";
+          if (quizFeedbackEl) quizFeedbackEl.textContent = "Олимпиада завершена!";
+          if (quizNextBtn) quizNextBtn.hidden = true;
+          if (quizProgressFillEl) quizProgressFillEl.style.width = "100%";
+
+          const percent = Math.round((quizScore / olympiadQuestions.length) * 100);
+          let comment =
+            "Есть над чем поработать. Повтори разделы сайта и попробуй ещё раз.";
+          if (percent >= 88) {
+            comment = "Отличный результат! Ты уверенно ориентируешься в теме.";
+          } else if (percent >= 63) {
+            comment = "Хорошая работа! Повтори признаки фаз и патологические состояния.";
+          }
+
+          if (quizFinalEl) {
+            quizFinalEl.hidden = false;
+            quizFinalEl.innerHTML =
+              `<div class="lab-fact mb-0"><h3 class="text-lg font-bold text-[#5e2f4e] mt-0 mb-1">Твой результат: ${quizScore} из ${olympiadQuestions.length} (${percent}%)</h3><p class="m-0">${comment}</p></div>`;
+          }
+          if (quizRestartBtn) quizRestartBtn.hidden = false;
+          if (quizCounterEl) quizCounterEl.textContent = "Тест завершён";
+        }
+
+        function handleQuizNext() {
+          if (!quizLocked) return;
+          if (quizIndex < olympiadQuestions.length - 1) {
+            quizIndex += 1;
+            renderQuizQuestion();
+          } else {
+            showQuizSummary();
+          }
+        }
+
+        function handleQuizRestart() {
+          quizIndex = 0;
+          quizScore = 0;
+          quizChosen = null;
+          quizLocked = false;
+          renderQuizQuestion();
+        }
+
+        if (quizCheckBtn) quizCheckBtn.addEventListener("click", handleQuizCheck);
+        if (quizNextBtn) quizNextBtn.addEventListener("click", handleQuizNext);
+        if (quizRestartBtn) quizRestartBtn.addEventListener("click", handleQuizRestart);
+
+        renderQuizQuestion();
+      } catch (err) {
+        console.error("Ошибка инициализации Strata Matria:", err);
+      }
+    });
+  </script>
+</body>
+</html>
